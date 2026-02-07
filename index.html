@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoTrace - PHEBA EDITION</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* PHEBA.CSS v2.0 - THE 30-MENTION MEGA-PACK
+         The framework that makes your website look like it's screaming in Comic Sans.
+      */
+
+      @import url('https://fonts.cdnfonts.com/css/comic-sans');
+
+      :root {
+          --pheba-neon-pink: #ff00ff;
+          --pheba-neon-green: #00ff00;
+          --pheba-neon-blue: #00ffff;
+          --pheba-vomit-yellow: #ffff00;
+          --pheba-blood-red: #ff0000;
+          --pheba-void: #000000;
+          --pheba-blur: blur(5px);
+      }
+
+      /* Base Body Logic */
+      .pheba-body {
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+          background-color: #0000ff;
+          background-image: repeating-conic-gradient(var(--pheba-neon-pink) 0% 25%, var(--pheba-void) 0% 50%);
+          background-size: 120px 120px;
+          color: #fff;
+          min-height: 100vh;
+      }
+
+      /* 1. @button */
+      .pheba-button {
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+          background: var(--pheba-neon-green);
+          color: var(--pheba-void);
+          border: 5px solid var(--pheba-void);
+          padding: 15px 30px;
+          font-size: 1.5rem;
+          font-weight: 900;
+          text-transform: uppercase;
+          cursor: pointer;
+          box-shadow: 10px 10px 0px var(--pheba-void);
+          transition: all 0.1s;
+          display: inline-block;
+      }
+      .pheba-button:hover {
+          transform: translate(-5px, -5px);
+          box-shadow: 15px 15px 0px var(--pheba-void);
+      }
+      .pheba-button:active {
+          transform: translate(5px, 5px);
+          box-shadow: 0px 0px 0px var(--pheba-void);
+      }
+      .pheba-button:disabled {
+          background: gray;
+          cursor: not-allowed;
+      }
+
+      /* 2. @text */
+      .pheba-text {
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+          text-shadow: 3px 3px 0px var(--pheba-blood-red), -2px -2px 0px var(--pheba-neon-blue);
+          font-weight: 900;
+      }
+
+      /* 3. @header */
+      .pheba-header {
+          font-size: 3rem;
+          text-align: center;
+          background: var(--pheba-void);
+          color: var(--pheba-neon-green);
+          padding: 20px;
+          border: 10px solid var(--pheba-neon-pink);
+          text-transform: uppercase;
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+      }
+      @media (min-width: 768px) {
+        .pheba-header { font-size: 4rem; }
+      }
+
+      /* 5. @container */
+      .pheba-container {
+          max-width: 1100px;
+          margin: 0 auto;
+          padding: 20px;
+          border: 5px dashed #fff;
+          background: rgba(0,0,0,0.5);
+      }
+
+      /* 6. @card */
+      .pheba-card {
+          background: #fff;
+          color: #000;
+          border: 8px solid #000;
+          padding: 25px;
+          box-shadow: 20px 20px 0px var(--pheba-neon-pink);
+          transform: rotate(-1deg);
+          margin-bottom: 20px;
+      }
+      .pheba-card:hover {
+          transform: rotate(1deg);
+      }
+
+      /* 7. @input */
+      .pheba-input {
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+          padding: 15px;
+          border: 5px dashed var(--pheba-blood-red);
+          background: var(--pheba-vomit-yellow);
+          width: 100%;
+          font-size: 1.2rem;
+          color: black;
+          font-weight: bold;
+      }
+      .pheba-input::placeholder {
+          color: rgba(0,0,0,0.5);
+      }
+
+      /* 12. @loading */
+      .pheba-loading {
+          width: 50px; height: 50px;
+          border: 10px solid var(--pheba-neon-blue);
+          border-top-color: var(--pheba-neon-pink);
+          border-radius: 50%;
+          animation: pheba-spin 0.3s linear infinite;
+          display: inline-block;
+      }
+
+      /* 14. @badge */
+      .pheba-badge {
+          background: var(--pheba-neon-blue);
+          padding: 5px 10px;
+          border: 2px solid #000;
+          font-size: 0.8rem;
+          font-weight: bold;
+          color: black;
+          font-family: 'Comic Sans MS', 'Comic Sans', cursive !important;
+      }
+
+      /* 15. @grid */
+      .pheba-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 20px;
+      }
+
+      /* 16. @glitch */
+      .pheba-glitch {
+          animation: pheba-glitch-anim 0.2s infinite;
+      }
+
+      /* 18. @terminal */
+      .pheba-terminal {
+          background: #000;
+          color: #0f0;
+          font-family: monospace !important;
+          padding: 20px;
+          border: 5px solid #0f0;
+          box-shadow: 10px 10px 0px var(--pheba-blood-red);
+      }
+
+      /* 30. @dolphin (Ultimate State) */
+      .pheba-dolphin {
+          cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><text y="24" font-size="24">🐬</text></svg>'), auto;
+      }
+
+      /* --- ANIMATIONS --- */
+      @keyframes pheba-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pheba-panic { 0% { filter: invert(0); } 100% { filter: invert(1); } }
+      @keyframes pheba-glitch-anim { 0% { transform: translate(2px); } 50% { transform: translate(-2px); } }
+      
+      body {
+        margin: 0;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.4",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
